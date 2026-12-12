@@ -13,7 +13,6 @@
 | dev-principles | decisions-dev-principles.md | 開發原則, 程式碼優先, token, 精準度, 設計決策 | [固] |
 | platform-plan | catclaw-platform-plan.md | 平台升級, 全系統藍圖, agent loop, tool 系統, provider 抽換, 記憶搬遷, 七大子系統, Sprint | [固] |
 | catclaw-v2-plan | catclaw-v2-plan.md | V2, catclaw v2, context engineering, inbound history, CE, compaction, token追蹤, turn audit, session snapshot, rollback, /stop | [固] |
-| smoke-test-gaps | smoke-test-gaps.md | smoke test, 未覆蓋, failover, E2E, 測試缺口 | [臨] |
 | feedback-merge-confirm | feedback-merge-confirm.md | merge, git merge, 合併, 上GIT, push main | [固] |
 | feedback-discord-report | feedback-discord-report.md | 完成, 回報, Discord, 主動 | [固] |
 | feedback-language | feedback-language.md | 日文, Japanese, 語言, 中文, 回應語言 | [固] |

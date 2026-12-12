@@ -39,3 +39,4 @@
 | reference-issue-tracking-channel | memory/reference-issue-tracking-channel.md | 議題追蹤, CatClaw議題追蹤, judy bridge, 階段議題, 議題頻道, 1498730217278148659 | shared |
 | tool-quality-check | memory/tool-quality-check.md | quality-check, 自檢, 品質檢查, 幻覺偵測, hallucination, 套娃, externalization recursion, trace 異常, agent loop 異常, pnpm quality-check | shared |
 | catclaw-線上程式直接跑-repo-的-dist-且模組用到才載入-測試編譯要輸出到別的資料夾-build-進-dist-等於半熱更新 | memory/shared/驗證與實證/catclaw-線上程式直接跑-repo-的-dist-且模組用到才載入-測試編譯要輸出到別的資料夾-build-進-dist-等於半熱更新.md | dist, build, tsc, smoke test, 測試編譯, 重啟, 熱更新, outDir, 冒煙 | shared |
+| wrong-assumptions | memory/failures/wrong-assumptions.md | 假設錯誤, wrong assumption, config_get, system prompt, 模型資訊 | shared |

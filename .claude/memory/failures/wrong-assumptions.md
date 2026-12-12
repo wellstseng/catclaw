@@ -5,6 +5,7 @@
 - Type: procedural
 - Created: 2026-04-04
 - Source: commit:0c90af3 2026-04-10（原對話已逾保留期）
+- Trigger: 假設錯誤, wrong assumption, config_get, system prompt, 模型資訊
 
 ## 知識
 

@@ -573,6 +573,18 @@
         "冒煙"
       ],
       "scope": "shared"
+    },
+    {
+      "name": "wrong-assumptions",
+      "path": "memory/failures/wrong-assumptions.md",
+      "triggers": [
+        "假設錯誤",
+        "wrong assumption",
+        "config_get",
+        "system prompt",
+        "模型資訊"
+      ],
+      "scope": "shared"
     }
   ]
 }

@@ -1,5 +1,6 @@
 # Feedback: merge 前必須明確確認
 
+- Scope: shared
 - Confidence: [固]
 - Trigger: merge, git merge, 合併, 上 GIT, push main
 - Source: commit:d49444a 2026-03-29（原對話已逾保留期）
