@@ -1,7 +1,7 @@
 # Feature: CLI Bridge 重啟接續任務（方案 C）
 
 > ICLD（Incremental Closed-Loop Development）Sprint 拆解。
-> 來源議題：`~/WellsDB/CatClaw議題追蹤/2026-04-27_優化_CLIBridge重啟接續任務.md`
+> 來源議題：`~/WellsDB/封存/CatClaw議題追蹤/已處理/2026-04-27_優化_[處理中]_CLIBridge重啟接續任務.md`
 > 決策：方案 C（治本，bridge 維護 turn 狀態機 + checkpoint）
 > 起源 commit：階段 3-C（Sprint 1）
 

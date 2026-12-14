@@ -737,7 +737,7 @@ function configSnapshotJson(config: CliBridgeConfig, channelId: string): string 
 /**
  * 立即觸發 hot-reload（給 dashboard save 等明確 user 操作用，不等 watchFile interval）
  *
- * 議題：~/WellsDB/CatClaw議題追蹤/2026-05-14_優化_CLIBridge設定儲存後重啟套用
+ * 議題：~/WellsDB/封存/CatClaw議題追蹤/已處理/2026-05-14_優化_[已實作]_CLIBridge設定儲存後重啟套用.md
  * decision = 已啟動的cli應該要終止並重啟；保證 save 後立即 shutdown + rebuild
  */
 export async function triggerHotReload(): Promise<void> {

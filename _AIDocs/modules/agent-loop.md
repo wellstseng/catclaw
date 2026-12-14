@@ -294,4 +294,4 @@ Per-turn 工具結果 token 累計追蹤（`turnToolResultTokens`），接近 bu
 - `trace.recordResponse(fullResponse, ...)` 後呼 `indexMessage(role="assistant")`（項目 9 Phase 1，跨 session 訊息索引）
 - 新 import：`externalizeToolOutput / shouldExternalizeToolOutput / ExternalizedToolOutput` from `./tool-output-store.js`
 
-詳見：`~/WellsDB/知識庫/CatClaw 整合 Hermes 實作報告 v3.md`
+詳見：`~/WellsDB/封存/CatClaw 整合 Hermes 實作報告 v3.md`

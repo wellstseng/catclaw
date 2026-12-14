@@ -4,7 +4,7 @@
 
 ## 前置需求
 
-- Obsidian vault 路徑已知（例如 `C:\Users\wells\WellsDB\知識庫` 或 `~/WellsDB/知識庫`）
+- Obsidian vault 路徑已知（例如 `C:\Users\<user>\ObsidianVault` 或 `~/ObsidianVault`）
 - Python 3 已安裝（Claude Code hook 需要）
 
 ## A. CatClaw Atom → Obsidian
@@ -25,7 +25,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { basename, join } from "node:path";
 
 // ★ 改成你的 Obsidian vault 路徑
-const OBSIDIAN_BASE = "C:\\Users\\wells\\WellsDB\\知識庫\\CatClaw";
+const OBSIDIAN_BASE = "C:\\Users\\<user>\\ObsidianVault\\CatClaw";
 
 export default defineHook(
   {
@@ -135,7 +135,7 @@ from pathlib import Path
 from datetime import datetime
 
 # ★ 改成你的 Obsidian vault 路徑
-OBSIDIAN_BASE = Path(r"C:\Users\wells\WellsDB\知識庫\ClaudeCode")
+OBSIDIAN_BASE = Path(r"C:\Users\<user>\ObsidianVault\ClaudeCode")
 
 def main():
     raw = sys.stdin.read()

@@ -2573,7 +2573,7 @@ const CFG_SCHEMA = [
     {k:'fileWatcher.maxEventsPerWindow',t:'num',l:'Max Events Per Window',d:'L4 全域速率限制：時間窗口內最大事件數（預設 50）'},
     {k:'fileWatcher.eventWindowMs',t:'num',l:'Event Window (ms)',d:'L4 全域速率限制的時間窗口（預設 60000 = 1 分鐘）'},
   ], arrayDynamic:true, arrayDynamicPath:'fileWatcher.watches', arrayKeyField:'label', entryFields:[
-    {k:'path',t:'text',l:'Path',d:'監聽路徑（支援 ~/），如 ~/WellsDB'},
+    {k:'path',t:'text',l:'Path',d:'監聽路徑（支援 ~/），如 ~/GoogleDB/知識庫'},
     {k:'ignoreDirs',t:'list',l:'Ignore Dirs',d:'忽略的目錄名稱（如 .obsidian, .trash, .git）'},
     {k:'ignorePatterns',t:'list',l:'Ignore Patterns',d:'忽略的檔案 glob（如 *.sync-conflict*）'},
     {k:'debounceMs',t:'num',l:'Debounce (ms)',d:'同一檔案連續變更的合併延遲（預設 1500）'},

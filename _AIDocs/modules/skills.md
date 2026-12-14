@@ -227,4 +227,4 @@ tier: standard | trigger: `/session`
 ### 已完整覆蓋 plan §「改進提案的觸發條件」3 條
 意外（error/exception/retry/interruption）/ 技巧（self-reflection）/ description 缺漏（self-reflection）。
 
-詳見 `modules/skill-improvement-store.md` 與 `~/WellsDB/知識庫/CatClaw 整合 Hermes 實作報告 v3.md`
+詳見 `modules/skill-improvement-store.md` 與 `~/WellsDB/封存/CatClaw 整合 Hermes 實作報告 v3.md`

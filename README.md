@@ -411,7 +411,7 @@ templates/
 
 **Dashboard 新增 3 tabs**：「Guardian」「洞察」「提案」+ 7 個新 API endpoints。
 
-詳見 `~/WellsDB/知識庫/CatClaw 整合 Hermes 實作報告 v3.md` + `_AIDocs/_CHANGELOG.md`。
+詳見 `~/WellsDB/封存/CatClaw 整合 Hermes 實作報告 v3.md` + `_AIDocs/_CHANGELOG.md`。
 
 ## 2026-05-26 ~ 2026-06-08 v4 系列更新
 

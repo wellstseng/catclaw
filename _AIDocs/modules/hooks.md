@@ -155,7 +155,7 @@ class HookRegistry {
 ```jsonc
 "fileWatcher": {
   "enabled": true,
-  "watches": [{ "label": "obsidian", "path": "~/WellsDB", "ignoreDirs": [".obsidian", ".trash", ".git"] }]
+  "watches": [{ "label": "obsidian", "path": "~/ObsidianVault", "ignoreDirs": [".obsidian", ".trash", ".git"] }]
 }
 ```
 

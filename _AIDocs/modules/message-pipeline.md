@@ -120,4 +120,4 @@ Web Chat 支援選擇任意現有 session（包含 Discord 的）。
 - `trace.recordContextStart()` 後：若 `_refExpansionResults.length > 0` → `trace.recordReferencesExpanded()`；若 `_pathHintCandidates.length > 0` → `trace.recordPathHintCandidates()`
 - user message 進入後（即 prompt assembly 前）→ `indexMessage(role="user")` 寫入跨 session 訊息索引（項目 9 Phase 1）
 
-詳見：`~/WellsDB/知識庫/CatClaw 整合 Hermes 實作報告 v3.md`
+詳見：`~/WellsDB/封存/CatClaw 整合 Hermes 實作報告 v3.md`

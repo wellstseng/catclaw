@@ -343,4 +343,4 @@ CE 設定統一在 `catclaw.json` 的 `contextEngineering` 區塊：
   - `parsed.pending` 解析成功 → 呼 `pending-rut-detector.recordPendingQuestions(sessionKey, pending)`（項目 7 plan §範圍擴充：拖延型 rut 偵測）
 - **`ContextEngine.build` 主迴圈**：`name === "compaction"` 時 attach `detail.summaryStructure` / `summaryMode`
 
-詳見：`~/WellsDB/知識庫/CatClaw 整合 Hermes 實作報告 v3.md`
+詳見：`~/WellsDB/封存/CatClaw 整合 Hermes 實作報告 v3.md`

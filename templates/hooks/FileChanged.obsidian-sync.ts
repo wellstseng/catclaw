@@ -6,7 +6,7 @@
  *   2. catclaw.json 設定 fileWatcher 監聽 Obsidian vault：
  *      "fileWatcher": {
  *        "enabled": true,
- *        "watches": [{ "label": "obsidian", "path": "~/WellsDB" }]
+ *        "watches": [{ "label": "obsidian", "path": "~/ObsidianVault" }]
  *      }
  *   3. fs.watch 自動 reload，Obsidian 中 .md 變更即觸發
  *

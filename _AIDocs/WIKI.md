@@ -624,7 +624,7 @@ strip 註解後仍需合法 JSON，否則 hot-reload 持續失敗。
 - 項目 10 4 觸發：error / exception / retry / interruption / self-reflection（LLM judge）
 - 項目 12：trace.guardianHits schema + falsePositive 標註 → trajectory-fingerprint plumbing
 
-詳見 `_AIDocs/_CHANGELOG.md` 4 條 v3-followup entries + `~/WellsDB/知識庫/CatClaw 整合 Hermes 實作報告 v3.md`。
+詳見 `_AIDocs/_CHANGELOG.md` 4 條 v3-followup entries + `~/WellsDB/封存/CatClaw 整合 Hermes 實作報告 v3.md`。
 
 
 ---

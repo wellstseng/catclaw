@@ -74,7 +74,7 @@ let _cooldownMs = 120_000;
 /**
  * 萃取前向量去重門檻：cosine score ≥ 此值的既有 atom 視為已存在 → 跳過 + bump confirmations
  *
- * 議題：~/WellsDB/CatClaw議題追蹤/2026-05-06_議題_記憶萃取品質_臨時記憶重複片段
+ * 議題：~/WellsDB/封存/CatClaw議題追蹤/已處理/2026-05-06_議題_[已實作]_記憶萃取品質_臨時記憶重複片段.md
  * decision = 深究、ABC 都處理；本 const 對應 Sprint 1 = 方向 A
  */
 const DEDUP_THRESHOLD = 0.85;

@@ -410,7 +410,7 @@ Landed 10/11 items (91%) of Hermes integration plan (items 11/13 deferred).
 
 **Dashboard new tabs**: "Guardian" / "Insights" / "Improvements" + 7 new API endpoints.
 
-See `~/WellsDB/知識庫/CatClaw 整合 Hermes 實作報告 v3.md` + `_AIDocs/_CHANGELOG.md`.
+See `~/WellsDB/封存/CatClaw 整合 Hermes 實作報告 v3.md` + `_AIDocs/_CHANGELOG.md`.
 
 ## License
 

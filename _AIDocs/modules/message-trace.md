@@ -162,4 +162,4 @@ getTraceContextStore(): TraceContextStore | null
 - `GET /api/guardian-hits?limit=N` — 列攤平 hits
 - `POST /api/guardian-hits/label` body `{ traceId, hitIndex, falsePositive }`
 
-詳見：`~/WellsDB/知識庫/CatClaw 整合 Hermes 實作報告 v3.md`
+詳見：`~/WellsDB/封存/CatClaw 整合 Hermes 實作報告 v3.md`

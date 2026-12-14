@@ -670,7 +670,7 @@ async function execCliBridge(action: {
  * 只在 entry.injectResult.enabled = true 時觸發。
  * 主對話下次 turn 開始 → drainInboundHistory 自動帶入結果到 context。
  *
- * 議題：~/WellsDB/CatClaw議題追蹤/已處理/2026-04-30_議題_*agent排程執行回覆不注入下一輪對話*
+ * 議題：~/WellsDB/封存/CatClaw議題追蹤/已處理/2026-04-30_議題_[已實作]_agent排程執行回覆不注入下一輪對話.md
  */
 async function appendCronResultToInbound(entry: CronJobEntry, result: string): Promise<void> {
   if (!entry.injectResult?.enabled) return;

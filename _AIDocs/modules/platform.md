@@ -135,4 +135,4 @@ session 刪除時自動清理（fire-and-forget lazy import）：
 - `modules/message-index-store.md`（項目 9 Phase 1）
 - `modules/skill-improvement-store.md`（項目 10 Week 1）
 
-詳見：`~/WellsDB/知識庫/CatClaw 整合 Hermes 實作報告 v3.md`
+詳見：`~/WellsDB/封存/CatClaw 整合 Hermes 實作報告 v3.md`
