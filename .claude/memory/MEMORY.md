@@ -23,7 +23,6 @@
 | feedback-docs-sync | feedback_docs_sync.md | 文件同步, README, WIKI, _AIDocs, 知識庫, 腳本異動, 雙語 | [固] |
 | feedback-no-overinterpret | feedback_no_overinterpret_commands.md | 指令辨識, 過度推測, 認錯系統, CatClaw混淆, 直接執行 | [固] |
 | feedback-no-self-restart | feedback_no_self_restart.md | pm2 restart, 重啟, 殺自己, catclaw 重啟, bridge 斷線, parent process | [固] |
-| user-terminology-vault | user_terminology_vault.md | vault, obsidian, 傳到 vault, 記到 vault | [固] |
 | feedback-implementation-discipline | feedback_implementation_discipline.md | 大型實作, 架構, 多階段, refactor, 抽象層, plan, provider, 開工, 改檔 | [固] |
 | reference-issue-tracking-channel | reference-issue-tracking-channel.md | 議題追蹤, CatClaw議題追蹤, judy bridge, 階段議題, 議題頻道, 1498730217278148659 | [固] |
 | tool-quality-check | tool-quality-check.md | quality-check, 自檢, 品質檢查, 幻覺偵測, hallucination, 套娃, externalization recursion, trace 異常, pnpm quality-check | [固] |
@@ -37,7 +36,7 @@
 | 工作流 | 2 | `memory/shared/工作流/` |
 | 驗證與實證 | 1 | `memory/shared/驗證與實證/catclaw-線上程式直接跑-repo-的-dist-且模組用到才載入-測試編譯要輸出到別的資料夾-build-進-dist-等於半熱更新.md` |
 | (memory 根) | 10 | `memory/(memory 根)/` |
-| failures | 1 | `memory/failures/` |
+| failures | 2 | `memory/failures/` |
 
 | 尚未歸類（shared/ 平鋪） | 說明 |
 |------|------|
